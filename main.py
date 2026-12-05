@@ -1,4 +1,4 @@
-"""Entry point for the make.fun contest "SOL Tomorrow: The Sharpest Call Wins".
+"""Entry point for the make.fun contest "One Line on Next Week: Bitcoin and AI Agents".
 
 Reads the contest sentence from entry.txt and writes it verbatim
 to /output/entry.txt, with a write-back check that the output
